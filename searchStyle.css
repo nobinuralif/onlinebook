@@ -1,0 +1,50 @@
+/* searchStyle.css */
+
+/* Style for the search input field */
+#searchInput {
+    width: 300px;               /* Set the width of the search bar */
+    padding: 10px;              /* Add padding inside the input */
+    margin: 10px 0;             /* Add some margin around the search bar */
+    border: 1px solid #ccc;    /* Light grey border around the search bar */
+    border-radius: 5px;        /* Rounded corners for the search bar */
+    font-size: 16px;            /* Font size of the input text */
+    box-sizing: border-box;    /* Ensures padding and border don't affect width */
+}
+
+/* Style for the book list items */
+.book {
+    margin: 10px 0;             /* Margin between books */
+    padding: 15px;              /* Padding inside each book item */
+    border: 1px solid #ddd;    /* Light grey border around each book */
+    border-radius: 8px;        /* Rounded corners for each book */
+    background-color: #f9f9f9; /* Light background color for each book */
+    transition: transform 0.3s ease-in-out;  /* Smooth transition for hover effect */
+}
+
+/* Hover effect for each book */
+.book:hover {
+    transform: scale(1.05);     /* Slightly scale up the book on hover */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Add a subtle shadow */
+}
+
+/* Style for book title */
+.book-title {
+    font-size: 20px;            /* Larger font size for the book title */
+    font-weight: bold;          /* Make the title bold */
+    color: #333;                /* Dark text color for contrast */
+    margin-bottom: 10px;        /* Space below the title */
+}
+
+/* Style for book details (author and price) */
+.book p {
+    font-size: 16px;            /* Font size for author and price text */
+    color: #555;                /* Lighter color for the details */
+}
+
+/* Style for the book list container */
+#bookList {
+    display: flex;              /* Use flexbox for aligning books */
+    flex-wrap: wrap;            /* Allow books to wrap to next row */
+    justify-content: space-around;  /* Distribute the books evenly */
+    gap: 20px;                  /* Add space between books */
+}
